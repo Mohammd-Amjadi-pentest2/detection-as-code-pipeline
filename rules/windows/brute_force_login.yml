@@ -2,7 +2,7 @@ title: Windows Brute Force Login Attempt
 id: b3c2d4e5-f6a7-8901-bcde-f23456789012
 status: stable
 description: Detects multiple failed login attempts to Windows systems.
-author: Mohammd-Amjadi-pentest2
+author: Mohammad-Amjadi-pentest2
 date: 2026/03/19
 tags:
   - attack.credential_access
