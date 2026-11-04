@@ -6,8 +6,8 @@ description: Automated pipeline that validates, checks quality, and converts Sig
 
 # 🛡️ Detection-as-Code CI/CD Pipeline
 
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-blue?logo=github-actions)](https://github.com/Mohammd-Amjadi-pentest2/detection-as-code-pipeline/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](https://github.com/Mohammd-Amjadi-pentest2/detection-as-code-pipeline/blob/main/SECURITY.md)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-blue?logo=github-actions)](https://github.com/Mohammad-Amjadi-pentest2/detection-as-code-pipeline/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](https://github.com/Mohammad-Amjadi-pentest2/detection-as-code-pipeline/blob/main/SECURITY.md)
 [![Sigma](https://img.shields.io/badge/Sigma-Rules-orange)](https://github.com/SigmaHQ/sigma)
 
 > Automated GitHub Actions pipeline that validates Sigma rules on every commit — syntax check, quality control, MITRE ATT&CK verification, and Splunk SPL conversion.
@@ -74,10 +74,10 @@ detection-as-code-pipeline/
 
 ## 🔗 Links
 
-- 📦 [GitHub Repository](https://github.com/Mohammd-Amjadi-pentest2/detection-as-code-pipeline)
-- ⚙️ [Actions & Pipeline Runs](https://github.com/Mohammd-Amjadi-pentest2/detection-as-code-pipeline/actions)
-- 🔒 [Security Policy](https://github.com/Mohammd-Amjadi-pentest2/detection-as-code-pipeline/blob/main/SECURITY.md)
+- 📦 [GitHub Repository](https://github.com/Mohammad-Amjadi-pentest2/detection-as-code-pipeline)
+- ⚙️ [Actions & Pipeline Runs](https://github.com/Mohammad-Amjadi-pentest2/detection-as-code-pipeline/actions)
+- 🔒 [Security Policy](https://github.com/Mohammad-Amjadi-pentest2/detection-as-code-pipeline/blob/main/SECURITY.md)
 
 ---
 
-*Built by [Mohammd-Amjadi-pentest2](https://github.com/Mohammd-Amjadi-pentest2) · Powered by [Sigma](https://github.com/SigmaHQ/sigma) & GitHub Actions*
+*Built by [Mohammad-Amjadi-pentest2](https://github.com/Mohammad-Amjadi-pentest2) · Powered by [Sigma](https://github.com/SigmaHQ/sigma) & GitHub Actions*
