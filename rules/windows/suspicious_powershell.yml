@@ -2,7 +2,7 @@ title: Suspicious PowerShell Encoded Command
 id: a2b1c3d4-e5f6-7890-abcd-ef1234567890
 status: experimental
 description: Detects suspicious PowerShell execution with encoded commands used to obfuscate malicious payloads.
-author: Mohammd-Amjadi-pentest2
+author: Mohammad-Amjadi-pentest2
 date: 2026/03/19
 tags:
   - attack.execution
