@@ -2,7 +2,7 @@ title: Linux Sudo Privilege Escalation
 id: c4d3e5f6-a7b8-9012-cdef-345678901234
 status: stable
 description: Detects attempts to escalate privileges using sudo on Linux systems.
-author: Mohammd-Amjadi-pentest2
+author: Mohammad-Amjadi-pentest2
 date: 2026/03/19
 tags:
   - attack.privilege_escalation
